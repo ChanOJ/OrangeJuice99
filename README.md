@@ -124,7 +124,7 @@ node scripts/test_edge_script.mjs
 preview (the `site` entry of `.claude/launch.json`):
 
 ```bash
-python3 -m http.server 3738 --directory site
+python3 -m http.server 3738 --bind 0.0.0.0 --directory site
 ```
 
 ## Hosting (bunny.net, `infra/main.tf`)
