@@ -40,7 +40,6 @@ and a small Edge Script redirects the old `*.asp?id=` URLs to the static pages.
 | `scripts/bunny.py` | bunny.net API helpers shared by the scripts |
 | `scripts/bootstrap.sh` | One-time setup (`new` for this site, `github` for the repository and secrets) |
 | `.github/workflows/` | `infra.yml` (plan on PR, manual apply), `smoke.yml` (weekly smoke test); no deploy workflow |
-| `.claude/launch.json` | Local preview server (`site`) |
 | `private/` | Raw material, **git-ignored, never published** (see below) |
 | `scripts/mdf/` | Pure-Python reader for SQL Server 2000 `.MDF` files (schema, rows, text/image LOBs, procedure text) and the MDF to SQLite extractor |
 
@@ -121,7 +120,7 @@ node scripts/test_edge_script.mjs
 ```
 
 `.DS_Store` files (recreated by macOS) are ignored by all scripts and never uploaded. Local
-preview (the `site` entry of `.claude/launch.json`):
+preview:
 
 ```bash
 python3 -m http.server 3738 --bind 0.0.0.0 --directory site
